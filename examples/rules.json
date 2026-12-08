@@ -1,0 +1,40 @@
+{
+  "daily": {
+    "ATTENDANCE": {
+      "calculation": { "type": "attendance" }
+    },
+    "DAILY_OVERTIME": {
+      "appliesTo": { "weekdays": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY"] },
+      "calculation": { "type": "overtime" }
+    },
+    "OUTSIDE_WINDOW": {
+      "calculation": { "type": "outsideWindow" }
+    },
+    "SUNDAY_WORK": {
+      "appliesTo": { "weekdays": ["SUNDAY"], "publicHoliday": "EXCLUDE" },
+      "calculation": { "type": "attendance" }
+    },
+    "PUBLIC_HOLIDAY_WORK": {
+      "appliesTo": { "publicHoliday": "ONLY" },
+      "calculation": { "type": "attendance" }
+    }
+  },
+  "weekly": {
+    "WEEKLY_OVERTIME": {
+      "calculation": {
+        "type": "excessOverThreshold",
+        "source": "ATTENDANCE",
+        "threshold": "PT40H",
+        "reduceBy": ["DAILY_OVERTIME"]
+      }
+    }
+  },
+  "monthly": {
+    "MONTHLY_ATTENDANCE": {
+      "calculation": { "type": "sum", "source": "ATTENDANCE" }
+    },
+    "MONTHLY_DAILY_OVERTIME": {
+      "calculation": { "type": "sum", "source": "DAILY_OVERTIME" }
+    }
+  }
+}

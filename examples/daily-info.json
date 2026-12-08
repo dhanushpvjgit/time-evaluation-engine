@@ -1,0 +1,282 @@
+[
+  {
+    "date": "2026-01-05",
+    "weekday": "MONDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-06",
+    "weekday": "TUESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-07",
+    "weekday": "WEDNESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-08",
+    "weekday": "THURSDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-09",
+    "weekday": "FRIDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-10",
+    "weekday": "SATURDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-11",
+    "weekday": "SUNDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-12",
+    "weekday": "MONDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-13",
+    "weekday": "TUESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-14",
+    "weekday": "WEDNESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-15",
+    "weekday": "THURSDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-16",
+    "weekday": "FRIDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-17",
+    "weekday": "SATURDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-18",
+    "weekday": "SUNDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-19",
+    "weekday": "MONDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-20",
+    "weekday": "TUESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-21",
+    "weekday": "WEDNESDAY",
+    "publicHoliday": true,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-22",
+    "weekday": "THURSDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-23",
+    "weekday": "FRIDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-24",
+    "weekday": "SATURDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-25",
+    "weekday": "SUNDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-26",
+    "weekday": "MONDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-27",
+    "weekday": "TUESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-28",
+    "weekday": "WEDNESDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "weekday": "THURSDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "weekday": "FRIDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-01-31",
+    "weekday": "SATURDAY",
+    "publicHoliday": false,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "date": "2026-02-01",
+    "weekday": "SUNDAY",
+    "publicHoliday": true,
+    "expectedDuration": "PT8H",
+    "expectedWindow": {
+      "start": "08:00",
+      "end": "17:00"
+    }
+  }
+]
